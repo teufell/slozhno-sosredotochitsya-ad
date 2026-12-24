@@ -4,11 +4,22 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,89 @@
           </li>
         </ul>
       </nav>
+      <h1 class="header__title display-title" lang="en">no focus</h1>
+      <div class="header__description title-decor">
+        <p>Что делать, когда не можешь делать ничего</p>
+        <p>Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
+      </div>
     </header>
+
+    <main class="content">
+      <section class="content__section content__section_split">
+        <h2 class="content__title">Почему сосредоточиться так сложно</h2>
+        <div class="content__cards">
+          <article class="content__card">
+            <h3 class="content__heading title-decor">Многозадачность</h3>
+            <p>Представьте, что вы пишете письмо и между предложениями отвечаете на сообщения. Кажется, что оба дела продвигаются одновременно. На самом деле внимание движется туда и обратно. После каждого переключения надо вспомнить, где вы остановились и что собирались сделать дальше. Исследования
+              <a class="content__link" href="https://www.apa.org/topics/research/multitasking" target="_blank" rel="noopener">переключения задач</a>
+              показывают, что на это уходит время. Затраты особенно заметны, когда обе задачи требуют размышлений. Письмо, которое могло занять десять минут, растягивается на полчаса, хотя ни одно отдельное сообщение не казалось помехой.</p>
+          </article>
+          <article class="content__card">
+            <h3 class="content__heading title-decor">Дофамин</h3>
+            <p>Уведомление обещает что-то новое прямо сейчас. Завершённый текст или разобранная задача тоже приносят удовлетворение, но до этого ещё нужно дойти. Дофамин участвует в обучении на таких ожиданиях. Если быстрый способ отвлечься всегда под рукой, привычка проверять его укрепляется. В тишине даже обычная пауза в работе может показаться поводом открыть вкладку или потянуться за телефоном.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content__section content__section_distractions">
+        <h2 class="content__title">Что снижает концентрацию внимания?</h2>
+        <div class="content__cards content__cards_distractions">
+          <article class="content__card">
+            <h3 class="content__heading title-decor">Многозадачность</h3>
+            <p>Разговор, открытый рабочий чат и сложная таблица требуют разных действий. Если держать в голове всё сразу, становится труднее заметить ошибку или закончить мысль. Даже когда вкладки уже закрыты, незавершённые дела продолжают занимать внимание. Помогает записать, что понадобится сделать позже, и оставить перед собой материалы для текущей задачи.</p>
+          </article>
+          <article class="content__card">
+            <h3 class="content__heading title-decor">Еда</h3>
+            <p>Голод легко перебивает мысли о работе. Даже если не хочется выделять время на обед, постоянные походы за перекусом сами рвут рабочий ритм. Если замечаете, что внимание пропадает в одно и то же время, попробуйте заранее выделить спокойный перерыв на еду.</p>
+          </article>
+          <article class="content__card">
+            <h3 class="content__heading title-decor">Гаджеты</h3>
+            <p>Мерцающий экран, звук уведомления и значок с непрочитанными сообщениями дают повод переключиться. Иногда хватает и просто телефона рядом, чтобы захотелось проверить, не случилось ли чего за это время. Отключите лишние уведомления, а нужным перепискам выделите отдельное время. Тогда важные сообщения по-прежнему можно будет прочитать, а рабочий перерыв будет начинаться по вашему решению.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content__section content__section_split">
+        <h2 class="content__title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="content__cards">
+          <h3 class="content__heading title-decor">Пять простых (на самом деле не очень) советов</h3>
+          <article class="content__card">
+            <h4 class="content__heading content__heading_regular title-decor">Представьте небо и облака</h4>
+            <p>Заметьте, о чём думаете, когда отвлекаетесь. Можно представить эти мысли облаками, которые проходят через небо. Одно напоминает о звонке, другое о переписке. Дайте им пройти и вернитесь к тому, что было перед вами. Если мысль действительно важная, запишите её, чтобы потом вернуться к ней. Несколько таких пауз помогают заметить момент, когда внимание уходит, и продолжить работу с того же места.</p>
+          </article>
+          <article class="content__card">
+            <h4 class="content__heading content__heading_regular title-decor">Включите музыку</h4>
+            <p>Если вокруг слышны разговоры, попробуйте знакомую негромкую музыку без слов. Проверьте, легче ли вам читать и удерживать в голове смысл. Если вы начинаете прислушиваться к мелодии, тишина или ровный нейтральный шум могут подойти лучше.</p>
+          </article>
+          <article class="content__card">
+            <h4 class="content__heading content__heading_regular title-decor">Прогуляйтесь</h4>
+            <p>Когда уже третий раз перечитываете один абзац, сделайте перерыв и немного пройдитесь. Можно выбрать знакомый маршрут и посмотреть по сторонам. Телефон пригодится, если вы ждёте звонка, а ленту можно оставить до возвращения. Перед выходом отметьте, на чём остановились, чтобы потом начать с понятного следующего шага.</p>
+          </article>
+          <article class="content__card">
+            <h4 class="content__heading content__heading_regular title-decor">Хорошо ешьте</h4>
+            <p>Запланируйте обед так же, как планируете рабочую встречу. Можно заранее приготовить блюдо или решить, где поесть. Это избавит от лишнего выбора посреди сложной задачи. Во время обеда отложите текущую работу и вернитесь к ней после перерыва.</p>
+          </article>
+          <article class="content__card">
+            <h4 class="content__heading content__heading_regular title-decor">Читайте</h4>
+            <p>Выберите несколько страниц и прочитайте их без переключений. Если внимание уходит, вернитесь к последнему предложению, которое запомнили. После чтения попробуйте своими словами вспомнить основную мысль.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content__section content__section_gallery">
+        <h2 class="content__heading title-decor">А можно в картинках?</h2>
+        <div class="gallery">
+          <img class="gallery__image gallery__image_sunset" src="./images/sunset.png" alt="Солнце садится за розовые горы" width="1500" height="600" loading="lazy" />
+          <img class="gallery__image gallery__image_dessert" src="./images/ice-cream.png" alt="Шарики мороженого с забавными мордочками" width="600" height="600" loading="lazy" />
+          <img class="gallery__image gallery__image_tape" src="./images/tape.png" alt="Сиреневая аудиокассета среди разноцветных искр" width="900" height="600" loading="lazy" />
+          <img class="gallery__image gallery__image_books" src="./images/books.png" alt="Стопка книг и чашка" width="600" height="600" loading="lazy" />
+          <img class="gallery__image gallery__image_street" src="./images/street.png" alt="Тихая городская улица среди цветных зданий" width="900" height="600" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="footer__title display-title" lang="en">focus</h2>
+    </footer>
   </body>
 </html>
